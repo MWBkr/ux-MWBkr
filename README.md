@@ -5,4 +5,5 @@ Hello I am Matthew Baker a Computer Science student here at Chico State. I am al
 
 ## UX Journal
 [First Journal Entry](UXJournal1/)
+
 [Second Journal Entry](UXJournal2/)
